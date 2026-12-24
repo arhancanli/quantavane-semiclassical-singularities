@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this paper or the programs, please cite them as below. The semiclassical singularity theorem for timelike geodesics is due to C. J. Fewster and E.-A. Kontou, arXiv:2108.12668."
+title: "Uniform quantum energy inequalities and incompleteness from trapped surfaces in semiclassical gravity"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-semiclassical-singularities"
+preferred-citation:
+  type: article
+  title: "Uniform quantum energy inequalities and incompleteness from trapped surfaces in semiclassical gravity"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-semiclassical-singularities"
+references:
+  - type: article
+    title: "A semiclassical singularity theorem"
+    authors:
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Kontou
+        given-names: Eleni-Alexandra
+    year: 2022
+    url: "https://arxiv.org/abs/2108.12668"
+  - type: article
+    title: "Null energy conditions in quantum field theory"
+    authors:
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Roman
+        given-names: Thomas A.
+    year: 2003
+    url: "https://arxiv.org/abs/gr-qc/0209036"
