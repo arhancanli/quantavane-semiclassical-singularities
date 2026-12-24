@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python3 -m pip install numpy sympy
+      - run: python3 -m pip install numpy sympy mpmath
       - name: Constants, example metric and numbers, with controls
         run: ./run_and_check.sh python3 constants.py
       - name: Boosted charts (Lemma 11), floating point, with controls
@@ -35,3 +35,9 @@ jobs:
         run: ./run_and_check.sh python3 null_formulas.py
       - name: Examples (Section 9), exact and floating point, with controls
         run: ./run_and_check.sh python3 examples.py
+      - name: Explicit constants (Section 10), decimal arithmetic rounded upward, with controls
+        run: ./run_and_check.sh python3 maxwell_constants.py
+      - name: Exact examples for Section 10, with controls
+        run: ./run_and_check.sh python3 maxwell_formulas.py
+      - name: Second computation for Section 10, floating point, with controls
+        run: ./run_and_check.sh python3 maxwell_second.py

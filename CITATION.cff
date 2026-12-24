@@ -7,7 +7,7 @@ authors:
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-24
-version: "3.1"
+version: "3.2"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-semiclassical-singularities"
 preferred-citation:
@@ -45,6 +45,24 @@ references:
         given-names: Eleni-Alexandra
     year: 2022
     url: "https://arxiv.org/abs/2108.12668"
+  - type: article
+    title: "Stueckelberg massive electromagnetism in curved spacetime: Hadamard renormalization of the stress-energy tensor and the Casimir effect"
+    authors:
+      - family-names: Belokogne
+        given-names: Andrei
+      - family-names: Folacci
+        given-names: Antoine
+    year: 2016
+    url: "https://arxiv.org/abs/1512.06326"
+  - type: article
+    title: "A quantum weak energy inequality for spin-one fields in curved spacetime"
+    authors:
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Pfenning
+        given-names: Michael J.
+    year: 2003
+    url: "https://arxiv.org/abs/gr-qc/0303106"
   - type: article
     title: "Null energy conditions in quantum field theory"
     authors:
