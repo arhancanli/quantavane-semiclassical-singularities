@@ -1,11 +1,11 @@
 Programs for "Uniform quantum energy inequalities and incompleteness from trapped surfaces in semiclassical gravity"
-(Arhan Canli, Quantavane), version 3.2
+(Arhan Canli, Quantavane), version 3.3
 https://github.com/arhancanli/quantavane-semiclassical-singularities
 
 Python 3.9 or newer with numpy and sympy, which brings mpmath (python3 -m pip install numpy sympy). Run them inside this folder.
 The last line is RESULT ALL CHECKS PASSED, or RESULT CHECKS FAILED and exit code 1.
 ./run_and_check.sh COMMAND runs a program and fails unless this line is in the output and no check failed.
-Each program contains controls: wrong statements that it has to reject. No step of a proof in Sections 2 to 6 rests on a program.
+Each program contains controls: wrong statements that it has to reject. No step of a proof in Sections 2 to 6 or in Section 11 rests on a program.
 In Section 7 the numerical values of the bounds for mu, delta_0 and ||Psi''|| rest on program 3, in Section 8 those for mu^, delta^_0, the values at coincidence, B and theta on program 5,
 in Section 9 the two integrals in the proof of Proposition 27(b) on program 7, in Section 10 the values in Lemmas 38 and 39 and those of D on program 8.
 
