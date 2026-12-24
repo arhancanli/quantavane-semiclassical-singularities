@@ -7,7 +7,7 @@ authors:
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-24
-version: "1.0"
+version: "2.0"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-semiclassical-singularities"
 preferred-citation:
@@ -20,6 +20,15 @@ preferred-citation:
   year: 2026
   url: "https://github.com/arhancanli/quantavane-semiclassical-singularities"
 references:
+  - type: article
+    title: "Absolute quantum energy inequalities in curved spacetime"
+    authors:
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Smith
+        given-names: Calvin J.
+    year: 2008
+    url: "https://arxiv.org/abs/gr-qc/0702056"
   - type: article
     title: "A semiclassical singularity theorem"
     authors:

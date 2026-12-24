@@ -25,3 +25,7 @@ jobs:
         run: ./run_and_check.sh python3 constants.py
       - name: Boosted charts (Lemma 11), floating point, with controls
         run: ./run_and_check.sh python3 boosted_chart.py
+      - name: Explicit constants (Section 7), decimal arithmetic rounded upward, with controls
+        run: ./run_and_check.sh python3 explicit_constants.py
+      - name: Exact formulas of Section 7, de Sitter space, second computation, with controls
+        run: ./run_and_check.sh python3 explicit_formulas.py
