@@ -1,12 +1,13 @@
 Programs for "Uniform quantum energy inequalities and incompleteness from trapped surfaces in semiclassical gravity"
-(Arhan Canli, Quantavane), version 3.0
+(Arhan Canli, Quantavane), version 3.1
 https://github.com/arhancanli/quantavane-semiclassical-singularities
 
 Python 3.9 or newer with numpy and sympy (python3 -m pip install numpy sympy). Run them inside this folder.
 The last line is RESULT ALL CHECKS PASSED, or RESULT CHECKS FAILED and exit code 1.
 ./run_and_check.sh COMMAND runs a program and fails unless this line is in the output and no check failed.
 Each program contains controls: wrong statements that it has to reject. No step of a proof in Sections 2 to 6 rests on a program.
-In Section 7 the numerical values of the bounds for mu, delta_0 and ||Psi''|| rest on program 3, in Section 8 those for mu^, delta^_0, the values at coincidence, B and theta on program 5.
+In Section 7 the numerical values of the bounds for mu, delta_0 and ||Psi''|| rest on program 3, in Section 8 those for mu^, delta^_0, the values at coincidence, B and theta on program 5,
+in Section 9 the two integrals in the proof of Proposition 27(b) on program 7.
 
 1. python3 constants.py
    Exact (sympy): the constants of the inequality in Minkowski space, the Ricci tensor and the expansions of the example metric.
@@ -34,3 +35,7 @@ In Section 7 the numerical values of the bounds for mu, delta_0 and ||Psi''|| re
    Exact fractions: formula (23) in R^2 x S^2, R x S^3 and for the scale factor t^(2/3), the Gauss-Bonnet identity. Floating point: Lemma 24 against sums over modes in Minkowski space, de Sitter
    space and R x S^3 (the last one tests the logarithm and the remainder); mu^ and delta^_0 on a circle in the complex plane; B from the differential equations; the cancellation (31) for random tensors.
    Controls: 1/80 in the place of 1/60, 45/90 in the place of 37/90, a wrong coefficient of the logarithm, a wrong constant, 38 in the place of 39.6.
+7. python3 examples.py   (numpy)
+   Section 9. Exact fractions: the coefficient 1/7680 in Lemma 30, the norms and the factors 4.40, 4.82, 3.64, 1.98. Floating point: density and pressure of the radiation universe
+   (quadrature over the modes, two temperatures, four times) and of the open universe (nine cases) against the Einstein tensor, the two integrals in the proof of Proposition 27(b), the numbers of Proposition 29.
+   Controls: a wrong coefficient, half of the vacuum term, the vacuum term with the opposite sign, a norm that is too small, an energy that is too large, K = 4/t_3^2.

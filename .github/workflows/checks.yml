@@ -33,3 +33,5 @@ jobs:
         run: ./run_and_check.sh python3 null_constants.py
       - name: Closed form of Section 8 against mode sums, second computation, with controls
         run: ./run_and_check.sh python3 null_formulas.py
+      - name: Examples (Section 9), exact and floating point, with controls
+        run: ./run_and_check.sh python3 examples.py

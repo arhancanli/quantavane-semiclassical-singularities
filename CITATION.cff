@@ -7,7 +7,7 @@ authors:
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-24
-version: "3.0"
+version: "3.1"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-semiclassical-singularities"
 preferred-citation:
@@ -20,6 +20,13 @@ preferred-citation:
   year: 2026
   url: "https://github.com/arhancanli/quantavane-semiclassical-singularities"
 references:
+  - type: article
+    title: "The Chaplygin gas equation of state for the quantized free scalar field on cosmological spacetimes"
+    authors:
+      - family-names: Zschoche
+        given-names: Jan
+    year: 2014
+    url: "https://arxiv.org/abs/1303.4992"
   - type: article
     title: "Absolute quantum energy inequalities in curved spacetime"
     authors:
