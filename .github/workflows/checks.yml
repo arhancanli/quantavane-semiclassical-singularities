@@ -29,3 +29,7 @@ jobs:
         run: ./run_and_check.sh python3 explicit_constants.py
       - name: Exact formulas of Section 7, de Sitter space, second computation, with controls
         run: ./run_and_check.sh python3 explicit_formulas.py
+      - name: Explicit constants (Section 8), decimal arithmetic rounded upward, with controls
+        run: ./run_and_check.sh python3 null_constants.py
+      - name: Closed form of Section 8 against mode sums, second computation, with controls
+        run: ./run_and_check.sh python3 null_formulas.py

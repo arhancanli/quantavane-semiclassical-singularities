@@ -1,12 +1,12 @@
 Programs for "Uniform quantum energy inequalities and incompleteness from trapped surfaces in semiclassical gravity"
-(Arhan Canli, Quantavane), version 2.0
+(Arhan Canli, Quantavane), version 3.0
 https://github.com/arhancanli/quantavane-semiclassical-singularities
 
 Python 3.9 or newer with numpy and sympy (python3 -m pip install numpy sympy). Run them inside this folder.
 The last line is RESULT ALL CHECKS PASSED, or RESULT CHECKS FAILED and exit code 1.
 ./run_and_check.sh COMMAND runs a program and fails unless this line is in the output and no check failed.
 Each program contains controls: wrong statements that it has to reject. No step of a proof in Sections 2 to 6 rests on a program.
-In Section 7 the numerical values of the bounds for mu, delta_0 and ||Psi''|| rest on program 3.
+In Section 7 the numerical values of the bounds for mu, delta_0 and ||Psi''|| rest on program 3, in Section 8 those for mu^, delta^_0, the values at coincidence, B and theta on program 5.
 
 1. python3 constants.py
    Exact (sympy): the constants of the inequality in Minkowski space, the Ricci tensor and the expansions of the example metric.
@@ -26,3 +26,11 @@ In Section 7 the numerical values of the bounds for mu, delta_0 and ||Psi''|| re
    Lemma 17 against the original double integral on a shifted contour (floating point); de Sitter space with rational numbers; the scale factor t^(2/3);
    the bounds of Lemma 18 by another method (a linear system on a complex circle, Fourier transform).
    Controls: a wrong sign of a logarithm, 5 in the place of 6, a term of first order, wrong signs in de Sitter space.
+5. python3 null_constants.py   (standard library only)
+   Section 8. Upper bounds rounded upward: mu^, delta^_0 (16 cells), the logarithm, the renormalisation terms, the windows with offset 0.003 (B, A, L, theta), the start, the sum (33),
+   the conditions on G N theta_0^2, Corollary 23, the example 1/theta_0 = 3 km.
+   Controls: eps = 0.12, a false printed value, the sum at 38 in the place of 39.6.
+6. python3 null_formulas.py
+   Exact fractions: formula (23) in R^2 x S^2, R x S^3 and for the scale factor t^(2/3), the Gauss-Bonnet identity. Floating point: Lemma 24 against sums over modes in Minkowski space, de Sitter
+   space and R x S^3 (the last one tests the logarithm and the remainder); mu^ and delta^_0 on a circle in the complex plane; B from the differential equations; the cancellation (31) for random tensors.
+   Controls: 1/80 in the place of 1/60, 45/90 in the place of 37/90, a wrong coefficient of the logarithm, a wrong constant, 38 in the place of 39.6.

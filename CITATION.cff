@@ -7,7 +7,7 @@ authors:
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-24
-version: "2.0"
+version: "3.0"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-semiclassical-singularities"
 preferred-citation:
@@ -47,3 +47,14 @@ references:
         given-names: Thomas A.
     year: 2003
     url: "https://arxiv.org/abs/gr-qc/0209036"
+  - type: article
+    title: "The return of the singularities: applications of the smeared null energy condition"
+    authors:
+      - family-names: Freivogel
+        given-names: Ben
+      - family-names: Kontou
+        given-names: Eleni-Alexandra
+      - family-names: Krommydas
+        given-names: Dimitrios
+    year: 2022
+    url: "https://arxiv.org/abs/2012.11569"
